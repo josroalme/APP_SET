@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Setlists - FUNK U</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#ff007f" />
+  <style>
+    body { font-family: sans-serif; background: #111; color: #fff; text-align: center; padding: 2rem; }
+    .btn { background: #ff007f; color: white; padding: 0.5rem 1rem; border: none; margin: 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>GESTOR DE SETLISTS</h1>
+  <h3>FUNK U</h3>
+  <div id="app">
+    <!-- Aquí irá la lógica real de la app (simplificada por ahora) -->
+    <button class="btn" onclick="alert('Aquí iría tu gestor de setlists')">Setlists</button>
+    <button class="btn" onclick="alert('Aquí iría tu repertorio')">Repertorio</button>
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(reg => console.log('SW registrado', reg))
+        .catch(err => console.error('SW error', err));
+    }
+  </script>
+</body>
+</html>
